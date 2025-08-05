@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* App specific styles */
+body {
+  margin: 0;
+  font-family: 'Menlo', 'Consolas', 'Courier New', 'Hannotate SC', 'DengXian', monospace;
+  line-height: 1.4;
+  background-color: white;
+}
+
+/* Custom utility classes */
+.chat-message-time {
+  color: rgba(119, 119, 119, 1);
+  font-size: 10px;
+}
+
+.project-category-title {
+  background-color: rgba(242, 242, 242, 1);
+  border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.project-category-block {
+  background-color: rgba(255, 255, 255, 1);
+  border: 1px dashed rgba(51, 51, 51, 1);
+}
+
+.canvas-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.chat-input-container {
+  background-color: rgba(255, 255, 255, 1);
+  border-top: 2px solid rgba(0, 0, 0, 1);
+}
+
+.canvas-toolbar {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.toolbar-button {
+  background-color: rgba(255, 255, 255, 1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.toolbar-button:hover {
+  background-color: rgba(242, 242, 242, 1);
+}
+
+.toolbar-button.active {
+  background-color: rgba(0, 0, 0, 1);
+  color: rgba(255, 255, 255, 1);
+}
+
+.chat-message-user {
+  background-color: rgba(242, 242, 242, 1);
+  border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.chat-message-ai {
+  background-color: rgba(255, 255, 255, 1);
+  border: 1px solid rgba(0, 0, 0, 1);
+}
